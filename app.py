@@ -37,7 +37,7 @@ with col1:
         height=280,
         width=280,
         drawing_mode=drawing_mode,
-        display_toolbar=True,
+        return_image_data=True,
         key="full_app",
     )
 
