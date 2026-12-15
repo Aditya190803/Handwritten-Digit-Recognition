@@ -1,5 +1,8 @@
 # Handwritten Digit Recognition App
 
+> [!NOTE]
+> **This project is archived.** It got a final update in December 2026 and is no longer maintained. The code stays here, read-only, for reference.
+
 This is a simple Streamlit application for recognizing handwritten digits using a pre-trained TensorFlow model. Users can draw a digit on a canvas, and the app will predict the digit using the loaded model.
 
 ## Features
